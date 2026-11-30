@@ -39,7 +39,7 @@ def isWinner(x, nums):
         for num in range(nums[i]+1):
             if is_prime(num):
                 prime_nums.append(num)
-        if len(prime_nums) == 0 or len(prime_nums) % 2 != 0:
+        if len(prime_nums) == 0 or len(prime_nums) % 2 == 0:
             Ben += 1
         else:
             Maria += 1
@@ -52,4 +52,4 @@ def isWinner(x, nums):
 
 
 if __name__ == "__main__":
-    print("Winner: {}".format(isWinner(5, [2, 5, 1, 4, 3])))
+    print("Winner: {}".format(isWinner(10, [5, 5, 5, 5, 5, 2, 2, 2, 2, 2])))
