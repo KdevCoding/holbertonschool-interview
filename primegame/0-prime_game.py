@@ -3,6 +3,12 @@
 
 
 def is_prime(n: int) -> bool:
+    """check if is prime number
+
+    Args:
+        n (int): num to check
+
+    """
     if n <= 1:
         return False
     if n <= 3:
@@ -20,6 +26,12 @@ def is_prime(n: int) -> bool:
 
 
 def isWinner(x, nums):
+    """check is maria or ben wins based of game input
+
+    Args:
+        x (_type_): rounds to play
+        nums (_type_): what the range of numbers are each round
+    """
     Ben = 0
     Maria = 0
     for i in range(x):
